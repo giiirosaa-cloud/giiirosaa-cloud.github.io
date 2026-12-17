@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giselerosadesign.github.io/sitemap.xml
