@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://giselerosadesign.github.io/sitemap.xml
+Sitemap: https://giiirosaa-cloud.github.io/sitemap.xml
